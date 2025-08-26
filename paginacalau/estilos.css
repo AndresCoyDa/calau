@@ -1,0 +1,199 @@
+#cuerpo {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: #9DC183;
+}
+
+#cabecero {
+    width: 100%;
+    background-color: #6F4E37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+#titulo {
+    font-family: sans-serif;
+    font-size: 56px;
+    color: #9DC183;
+    margin: 15px;
+}
+
+.es, .en {
+    background-color: #9DC183;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding: 5px 15px;
+    margin: 5px;
+}
+.en{
+    margin-right:35px;
+}
+
+#nav {
+    border-bottom: solid 7px #6F4E37;
+}
+
+#barra {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.cafe, .taza, .contacto {
+    background-color: #6F4E37;
+    color: #9DC183;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.cafe:hover, .taza:hover, .contacto:hover {
+    transform: scale(1.2);
+}
+
+.uno, .dos, .tres {
+    text-decoration: none;
+    color: #9DC183;
+}
+
+.logo {
+    display: block;
+    margin: 30px auto;
+    border-radius: 100%;
+    border: 10px solid #6F4E37;
+    width: 60%;
+    max-width: 400px;
+    height:auto;
+}
+
+.contenedor {
+    width: 100%;
+    overflow: hidden;
+}
+
+#carrusel {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    animation: mover 20s linear infinite;
+}
+
+#carrusel li {
+    min-width: 200px;
+    margin-right: 10px;
+}
+
+#carrusel img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+@keyframes mover {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+#redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    list-style: none;
+}
+
+.instagram, .whatsapp {
+    background-color: #9DC183;
+    border: none;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.instagram:hover, .whatsapp:hover {
+    transform: scale(1.2);
+}
+
+.fo1, .fo2 {
+    border-radius: 50%;
+    width: 100%;
+    height: auto;
+}
+
+#pie {
+    margin-top: 25px;
+    border-top: solid 7px #6F4E37;
+    padding: 20px;
+    text-align: center;
+}
+
+.f1, .f2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    #titulo {
+        font-size: 10vw;
+        text-align: center;
+        width: 100%;
+    }
+
+    .es, .en {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    #barra {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cafe, .taza, .contacto {
+        font-size: 18px;
+        padding: 8px 12px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    #carrusel li {
+        min-width: 150px;
+    }
+
+    .instagram, .whatsapp {
+        width: 80px;
+        height: 80px;
+    }
+
+    .f1, .f2 {
+        font-size: 18px;
+        margin: 5px 0;
+        padding: 0 10px;
+    }
+}
